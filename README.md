@@ -1,4 +1,4 @@
-[![arckhe-tmusic — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-tmusic/)
+[![arckhe-tmusic — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-tmusic/guia/)
 
 ﻿tmusic â€” Monorepo (Next.js + PNPM)
 

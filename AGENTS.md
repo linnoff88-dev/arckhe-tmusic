@@ -2418,9 +2418,9 @@ Create an `index.md` file in the sharded folder that:
 
 ## Sections
 
-- [Section Name 1](https://linnoff88-dev.github.io/arckhe-tmusic/)
-- [Section Name 2](https://linnoff88-dev.github.io/arckhe-tmusic/)
-- [Section Name 3](https://linnoff88-dev.github.io/arckhe-tmusic/)
+- [Section Name 1](https://linnoff88-dev.github.io/arckhe-tmusic/guia/)
+- [Section Name 2](https://linnoff88-dev.github.io/arckhe-tmusic/guia/)
+- [Section Name 3](https://linnoff88-dev.github.io/arckhe-tmusic/guia/)
   ...
 ```
 
@@ -3838,11 +3838,11 @@ The index should be organized as follows:
 
 ## Root Documents
 
-### [Document Title](https://linnoff88-dev.github.io/arckhe-tmusic/)
+### [Document Title](https://linnoff88-dev.github.io/arckhe-tmusic/guia/)
 
 Brief description of the document's purpose and contents.
 
-### [Another Document](https://linnoff88-dev.github.io/arckhe-tmusic/)
+### [Another Document](https://linnoff88-dev.github.io/arckhe-tmusic/guia/)
 
 Description here.
 
@@ -3850,11 +3850,11 @@ Description here.
 
 Documents within the `folder-name/` directory:
 
-### [Document in Folder](https://linnoff88-dev.github.io/arckhe-tmusic/)
+### [Document in Folder](https://linnoff88-dev.github.io/arckhe-tmusic/guia/)
 
 Description of this document.
 
-### [Another in Folder](https://linnoff88-dev.github.io/arckhe-tmusic/)
+### [Another in Folder](https://linnoff88-dev.github.io/arckhe-tmusic/guia/)
 
 Description here.
 
@@ -3862,7 +3862,7 @@ Description here.
 
 Documents within the `another-folder/` directory:
 
-### [Nested Document](https://linnoff88-dev.github.io/arckhe-tmusic/)
+### [Nested Document](https://linnoff88-dev.github.io/arckhe-tmusic/guia/)
 
 Description of nested document.
 ```
@@ -3872,7 +3872,7 @@ Description of nested document.
 Each entry should follow this format:
 
 ```markdown
-### [Document Title](https://linnoff88-dev.github.io/arckhe-tmusic/)
+### [Document Title](https://linnoff88-dev.github.io/arckhe-tmusic/guia/)
 
 Brief description of the document's purpose and contents.
 ```
@@ -3914,7 +3914,7 @@ For each file referenced in the index but not found in the filesystem:
    ```markdown
    Missing file detected:
    Title: [Document Title]
-   Path: https://linnoff88-dev.github.io/arckhe-tmusic/
+   Path: https://linnoff88-dev.github.io/arckhe-tmusic/guia/
    Description: Existing description
    Section: [Root Documents | Folder Name]
 
